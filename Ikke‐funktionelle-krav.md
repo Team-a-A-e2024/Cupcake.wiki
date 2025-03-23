@@ -1,0 +1,6 @@
+- [ ] Der laves en mockup i Figma eller lignende, som viser de websider den færdige løsning kommer til at bestå af.
+- [ ] Ordrer, kunder og øvrige data skal gemmes i en database.
+- [ ] Databasen skal normaliseres på 3. normalform med mindre andet giver bedre mening.
+- [x] Kildekoden skal deles på GitHub.
+- [ ] Det færdige produkt skal udvikles i Java 17, Javalin, Thymeleaf template engine, Postgres Database, HTML og CSS.
+- [ ] Websitet skal helst kunne fungere tilfredsstillende både på en almindelig skærm og på en mobiltelefon (iPhone 12 og lignende). Hvis det volder problemer, så lav kun jeres løsning til en laptop.
