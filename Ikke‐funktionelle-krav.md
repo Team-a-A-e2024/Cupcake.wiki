@@ -1,4 +1,4 @@
-- [ ] Der laves en mockup i Figma eller lignende, som viser de websider den færdige løsning kommer til at bestå af.
+- [ ] Der laves en mockup i [Figma](https://www.figma.com/design/OnsC7x2Z5a5hZvoqBRFTT4/Cupcake?node-id=0-1&t=L6GauIPGbayR9EAv-1) eller lignende, som viser de websider den færdige løsning kommer til at bestå af.
 - [ ] Ordrer, kunder og øvrige data skal gemmes i en database.
 - [ ] Databasen skal normaliseres på 3. normalform med mindre andet giver bedre mening.
 - [x] Kildekoden skal deles på GitHub.
