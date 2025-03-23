@@ -1,2 +1,3 @@
 - [Planning poker](https://planningpokeronline.com/)
 - [Figma design](https://www.figma.com/design/OnsC7x2Z5a5hZvoqBRFTT4/Cupcake?node-id=0-1&t=L6GauIPGbayR9EAv-1)
+- [Rapport](https://docs.google.com/document/d/1TPvSyjZ7fxJk0GMxuaL-haHX-hqidxivenIX7-Vgbl8/edit?usp=sharing)
