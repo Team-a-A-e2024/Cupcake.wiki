@@ -4,3 +4,7 @@
 | Emil | | |
 | Frederik | | |
 | Thomas | | |
+
+- Scrum Master
+- Product Owner
+- Tech Lead
