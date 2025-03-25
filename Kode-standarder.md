@@ -5,3 +5,5 @@
 - Ingen dobbelt mellemrum og tomme-linjer
 - Metoder og variables skal navngives efter hvad de gør/hvad de indeholder
 - Metoder skal kun gøre 1 ting (til deres bedste evne)
+- Unit Test på alt der ikke er auto genereret kode (getter/setter/to-string etc.)
+- Integrations Test på mappers
