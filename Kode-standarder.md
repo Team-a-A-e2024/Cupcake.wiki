@@ -7,3 +7,4 @@
 - Metoder skal kun gøre 1 ting (til deres bedste evne)
 - Unit Test på alt der ikke er auto genereret kode (getter/setter/to-string etc.)
 - Integrations Test på mappers
+- Branches navngives feature efterfulgt af User Story nummer f.eks. `feature/US-1`
