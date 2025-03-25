@@ -1,1 +1,3 @@
-- 
+- User storien er testet
+- Alle ikke-funktionelle krav er opfyldt (hvis muligt)
+- Pull Requestet er blevet approvet af Tech Lead og merget ind i Master branchen
