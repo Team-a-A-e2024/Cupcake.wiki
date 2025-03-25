@@ -1,1 +1,7 @@
-- 
+- Al Java kode skal skrives i camelCase (undtagen klasse navne)
+- Database tabeller og kolonner skal skrives i snake_case
+- HTML skal skrives i kebab-case
+- Kommentarer før metoden (med mindre at metoden er selvforklarende)
+- Ingen dobbelt mellemrum og tomme-linjer
+- Metoder og variables skal navngives efter hvad de gør/hvad de indeholder
+- Metoder skal kun gøre 1 ting (til deres bedste evne)
