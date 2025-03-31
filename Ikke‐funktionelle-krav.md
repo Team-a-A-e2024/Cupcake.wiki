@@ -1,6 +1,6 @@
-- [ ] Der laves en mockup i [Figma](https://www.figma.com/design/OnsC7x2Z5a5hZvoqBRFTT4/Cupcake?node-id=0-1&t=L6GauIPGbayR9EAv-1) eller lignende, som viser de websider den færdige løsning kommer til at bestå af.
-- [ ] Ordrer, kunder og øvrige data skal gemmes i en database.
-- [ ] Databasen skal normaliseres på 3. normalform med mindre andet giver bedre mening.
+- [x] Der laves en mockup i [Figma](https://www.figma.com/design/OnsC7x2Z5a5hZvoqBRFTT4/Cupcake?node-id=0-1&t=L6GauIPGbayR9EAv-1) eller lignende, som viser de websider den færdige løsning kommer til at bestå af.
+- [x] Ordrer, kunder og øvrige data skal gemmes i en database.
+- [x] Databasen skal normaliseres på 3. normalform med mindre andet giver bedre mening.
 - [x] Kildekoden skal deles på GitHub.
 - [x] Det færdige produkt skal udvikles i Java 17, Javalin, Thymeleaf template engine, Postgres Database, HTML og CSS.
-- [ ] Websitet skal helst kunne fungere tilfredsstillende både på en almindelig skærm og på en mobiltelefon (iPhone 12 og lignende). Hvis det volder problemer, så lav kun jeres løsning til en laptop.
+- [x] Websitet skal helst kunne fungere tilfredsstillende både på en almindelig skærm og på en mobiltelefon (iPhone 12 og lignende). Hvis det volder problemer, så lav kun jeres løsning til en laptop.
