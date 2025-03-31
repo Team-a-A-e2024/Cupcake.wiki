@@ -1,5 +1,5 @@
 - [x] Et [ERD](https://github.com/Team-a-A-e2024/Cupcake/blob/master/src/main/resources/sql/ERD.png) over databasen.
-- [ ] Et kørende website, som løser Olsker Cupcakes behov. Vi har ikke lavet en virtuel maskine i skyen til at hoste vores website på nettet, så det er fint nok at I kan vise løsningen frem på jeres egen laptop.
+- [x] Et kørende website, som løser Olsker Cupcakes behov. Vi har ikke lavet en virtuel maskine i skyen til at hoste vores website på nettet, så det er fint nok at I kan vise løsningen frem på jeres egen laptop.
 - [x] Hver user story implementeres en ad gangen. Kunden vil som minimum se en løsning på de første seks. I skal selv prioritere rækkefølgen af user stories og gerne komme med et gæt på hvor lang tid det tager at lave dem.
 - [x] Når de første 6 user-stories er implementeret, tager I resten en ad gangen og ser hvor langt I når.
 - [ ] Der skal leveres en lille [rapport](https://docs.google.com/document/d/1TPvSyjZ7fxJk0GMxuaL-haHX-hqidxivenIX7-Vgbl8/edit?usp=sharing) og anden teknisk dokumentation. Det optimale ville være hvis I er færdige med at kode webshoppen i løbet af mandag i projektets uge-2, og så bruger et par dage på dokumentationen.
