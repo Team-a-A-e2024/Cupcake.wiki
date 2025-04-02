@@ -1,4 +1,4 @@
 - [x] Opgaven skal laves i grupper med 2-4 personer i hver. Gruppetilmelding foretages på Moodle. Der gives 30 study points for fuld medvirken til opgaven. Dvs, at man har taget tilstrækkeligt ansvar for gruppens arbejde, leveret en løsning og deltaget ved prøveeksamen.
 - [x] Husk at skrive gruppenavn på opgaven.
-- [ ] Deadline for indlevering af kode og rapport kan ses på Moodle. Der afleveres et link til GitHub, hvor kode og rapport skal forefindes. Rapporten skal afleveres i pdf-format og ligges i en separat folder ved navn “rapport”. Selve rapport-filen kaldes for “rapport.pdf”.
+- [x] Deadline for indlevering af kode og rapport kan ses på Moodle. Der afleveres et link til GitHub, hvor kode og rapport skal forefindes. Rapporten skal afleveres i pdf-format og ligges i en separat folder ved navn “rapport”. Selve rapport-filen kaldes for “rapport.pdf”.
 - [x] [Info om prøveeksamen](https://dat2cph.github.io/spring2025/projekter/cupcake/trialexam/)
